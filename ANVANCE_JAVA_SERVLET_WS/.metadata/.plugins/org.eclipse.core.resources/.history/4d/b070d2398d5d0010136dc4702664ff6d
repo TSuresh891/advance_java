@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="insert" method="post">
+    <input type="number" placeholder="Enter the reg no" name="id"><br>
+    <input type="text" placeholder="Enter the std name" name="name"><br>
+    <input type="email" placeholder="Enter the email" name="email"><br>
+    <input type="text" placeholder="Enter the std course" name="course"><br>
+    <input type="button" val="add">
+</form>
+</body>
+</html>

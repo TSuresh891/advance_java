@@ -1,0 +1,33 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+       <servlet-name>addEmployee</servlet-name>
+       <servlet-class>com.jsp.servlet_employeedb.AddEmployee</servlet-class>
+  </servlet>
+  <servlet>
+       <servlet-name>updateEmployee</servlet-name>
+       <servlet-class>com.jsp.servlet_employeedb.UpdateEmployee</servlet-class>
+  </servlet>
+  <servlet>
+       <servlet-name>deleteEmployee</servlet-name>
+       <servlet-class>com.jsp.servlet_employeedb.UpdateEmployee</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>addEmployee</servlet-name>
+ <url-pattern>/add-employee</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  <servlet-name>updateEmployee</servlet-name>
+ <url-pattern>/update-employee</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  <servlet-name>deleteEmployee</servlet-name>
+ <url-pattern>/delete-employee</url-pattern>
+  </servlet-mapping>
+ 
+</web-app>

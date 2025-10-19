@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+	<display-name>SERVLET_EXAMPLE</display-name>
+	<servlet>
+	<servlet-name>whatever</servlet-name>
+	<servlet-class>com.jsp.servlet.DemoServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>whatever</servlet-name>
+	<url-pattern>/anything</url-pattern>
+	</servlet-mapping>
+</web-app>

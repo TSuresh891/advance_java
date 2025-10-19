@@ -1,0 +1,13 @@
+127.0.0.1 - - [14/Jul/2025:00:07:30 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:07:33 +0530] "GET /ServletCarProject_jsp/index.jsp HTTP/1.1" 200 267
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:07:33 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:07:38 +0530] "GET /ServletCarProject_jsp/AddCars.jsp HTTP/1.1" 200 599
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:08:16 +0530] "POST /ServletCarProject_jsp/add-car-details HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:08:16 +0530] "GET /ServletCarProject_jsp/index.jsp HTTP/1.1" 200 267
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:08:49 +0530] "GET /ServletCarProject_jsp/display-all-car HTTP/1.1" 200 1701
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:10:45 +0530] "GET /ServletCarProject_jsp/find-all-by-id?carId=107 HTTP/1.1" 200 533
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:10:52 +0530] "GET /ServletCarProject_jsp/find-all-by-id?carId=109 HTTP/1.1" 200 534
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:11:34 +0530] "POST /ServletCarProject_jsp/save-update HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:11:34 +0530] "GET /ServletCarProject_jsp/display-all-car HTTP/1.1" 200 1704
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:11:42 +0530] "GET /ServletCarProject_jsp/index.jsp HTTP/1.1" 200 267
+0:0:0:0:0:0:0:1 - - [14/Jul/2025:00:11:45 +0530] "GET /ServletCarProject_jsp/display-all-car HTTP/1.1" 200 1704

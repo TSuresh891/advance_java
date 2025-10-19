@@ -1,0 +1,5 @@
+package com.jsp.hibernate.Hibernate1_OneToOne;
+
+public class Person {
+
+}

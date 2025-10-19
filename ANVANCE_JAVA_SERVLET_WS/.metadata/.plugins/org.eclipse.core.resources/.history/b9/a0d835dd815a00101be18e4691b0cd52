@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>Calculator</h1>
+<h2><a href="ADD.html">
+ADD</a></h2>
+
+<h2><a href="sub.html">sub</a></h2>
+
+<h2><a href="mul.html">mul</a></h2>
+
+<h2><a href="div.html">div</a></h2>
+
+<h2><a href="modulus.html">mod</a></h2>
+</body>
+</html>

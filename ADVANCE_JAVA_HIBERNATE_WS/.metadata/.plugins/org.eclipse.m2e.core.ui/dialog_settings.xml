@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\ADVANCE_JAVA_WS&apos;s\ADVANCE_JAVA_HIBERNATE_WS\Hibernate_Demo"/>
+			<item value="C:\JDBC_ADVANCE_JAVA\ADVANCE_JAVA_HIBERNATE_WS\Hibernate_OneToOne"/>
+			<item value="C:\JDBC_ADVANCE_JAVA\ADVANCE_JAVA_HIBERNATE_WS\Hibernate_OneToOne\src\main\java\com\jsp\hibernate\Hibernate_OneToOne\App.java"/>
+			<item value="C:\JDBC_ADVANCE_JAVA\ADVANCE_JAVA_HIBERNATE_WS\Hibernate_Demo\src\main\java\com\jsp\hibernate\Hibernate_Demo\Product_Delete.java"/>
+			<item value="C:\JDBC_ADVANCE_JAVA\ADVANCE_JAVA_HIBERNATE_WS\Hibernate_Demo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.jsp.hibernate.Hibernate_JSP_Action_MovieDB"/>
+			<item value="com.jsp.hibernate.jpa"/>
+			<item value="com.jsp.hibernate.queries.hql"/>
+			<item value="com.jsp.hibernate.Hibernate_ManyToOne_OneToMany"/>
+			<item value="com.jsp.hibernate.Hibernate_OneToMany"/>
+			<item value="com.jsp.hibernate.Hibernate1_OneToOne"/>
+			<item value="com.jsp.hibernate.Hibernate_OneToOne"/>
+			<item value="com.jsp.hibernate.HibernateProject_EmployeeDB"/>
+			<item value="com.jsp.hibernate.HIbernate_Demo1"/>
+			<item value="com.jsp.hibernate.Hibernate_Demo"/>
+		</list>
+		<list key="groupId">
+			<item value="com.jsp.hibernate"/>
+		</list>
+		<list key="artifactId">
+			<item value="Hibernate_JSP_Action_MovieDB"/>
+			<item value="Hibernate_JPA"/>
+			<item value="Hibernate_Queries"/>
+			<item value="Hibernate_ManyToOne_OneToMany"/>
+			<item value="Hibernate_OneToMany"/>
+			<item value="Hibernate1_OneToOne"/>
+			<item value="Hibernate_OneToOne"/>
+			<item value="HibernateProject_EmployeeDB"/>
+			<item value="HIbernate_Demo1"/>
+			<item value="Hibernate_Demo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
